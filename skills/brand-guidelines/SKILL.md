@@ -1,73 +1,179 @@
 ---
 name: brand-guidelines
-description: Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.
+description: Applies EET Group's official brand colors and typography to any sort of artifact that may benefit from having EET Group's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.
 license: Complete terms in LICENSE.txt
 ---
 
-# Anthropic Brand Styling
+# EET Group Design Language
 
 ## Overview
 
-To access Anthropic's official brand identity and style resources, use this skill.
+To access EET Group's official brand identity and style resources, use this skill.
 
-**Keywords**: branding, corporate identity, visual identity, post-processing, styling, brand colors, typography, Anthropic brand, visual formatting, visual design
+**Keywords**: branding, corporate identity, visual identity, post-processing, styling, brand colors, typography, EET brand, visual formatting, visual design, B2B, IT distributor
 
 ## Brand Guidelines
 
-### Colors
+### Color Palette
 
-**Main Colors:**
+**Primary Colors:**
 
-- Dark: `#141413` - Primary text and dark backgrounds
-- Light: `#faf9f5` - Light backgrounds and text on dark
-- Mid Gray: `#b0aea5` - Secondary elements
-- Light Gray: `#e8e6dc` - Subtle backgrounds
+- Deep Navy Blue: `#1E3A5F` - Main brand color, used for the "Come together" badge and key UI elements
+- Clean White: `#FFFFFF` - Base backgrounds with generous white space
+- Subtle Gray: `#F5F5F5` - Subtle backgrounds and neutral elements
+
+**Secondary Colors:**
+
+- Bright Blue: `#0066CC` - Logo accent, icons, and links
 
 **Accent Colors:**
 
-- Orange: `#d97757` - Primary accent
-- Blue: `#6a9bcc` - Secondary accent
-- Green: `#788c5d` - Tertiary accent
+- Teal/Turquoise: `#00A0B0` - Used in abstract loop graphics, represents connection
+- Soft Magenta/Pink: `#E6007E` - Used in abstract loop graphics, adds visual interest
+- Navy Dots: `#1E3A5F` - Small circular accents for visual rhythm
 
 ### Typography
 
-- **Headings**: Poppins (with Arial fallback)
-- **Body Text**: Lora (with Georgia fallback)
-- **Note**: Fonts should be pre-installed in your environment for best results
+**Primary Typeface:** Clean, modern sans-serif throughout
+
+- **Headings**: Bold, clear hierarchy
+- **Body Text**: Readable, professional but accessible tone
+- **Taglines**: White text on dark navy for maximum contrast
+
+**Visual Hierarchy:**
+- Bold headings establish clear information structure
+- Generous line spacing for readability
+- Professional tone balanced with accessibility
+
+### Key Brand Elements
+
+**The "Come together" Badge:**
+- Circular dark blue element (`#1E3A5F`)
+- White tagline text for high contrast
+- Appears repeatedly as a unifying motif
+- Reinforces partnership and collaboration messaging
+
+**Interlinked Loop Graphics:**
+- Abstract curved shapes in teal (`#00A0B0`) and magenta (`#E6007E`)
+- Visual metaphor for connection and partnership
+- Represents bringing things together
+- Creates dynamic, modern aesthetic
+
+**Navy Dots:**
+- Small circular accents (`#1E3A5F`)
+- Adds visual rhythm to layouts
+- Provides subtle brand continuity
+
+**The EET Logo:**
+- Lowercase "eet" typography
+- Stylized speed/motion lines above the text
+- Suggests efficiency, speed, and forward movement
+- Modern, dynamic appearance
+
+## Design Principles
+
+### Overall Aesthetic
+
+The EET Group design language embodies:
+
+- **Modern & Clean**: Contemporary B2B professional aesthetic
+- **Generous White Space**: Allows content to breathe
+- **Clear Hierarchy**: Information is easily scannable
+- **Connection & Partnership**: Visual metaphors reinforce collaboration
+- **Professional yet Accessible**: Balance of authority and approachability
+
+### Layout Guidelines
+
+- Use generous white space between sections
+- Maintain clear visual hierarchy with bold headings
+- Apply the "Come together" badge as a repeating unifying element
+- Incorporate interlinked loop graphics for dynamic visual interest
+- Use navy dots sparingly for rhythm and accent
+
+### Color Usage
+
+- **Primary Navy**: Key UI elements, badges, accents
+- **White**: Main backgrounds, text on dark elements
+- **Bright Blue**: Interactive elements, links, logo accent
+- **Teal & Magenta**: Abstract graphics, connection metaphors
+- **Subtle Gray**: Secondary backgrounds, subtle divisions
+
+### Typography in Practice
+
+- **Headlines**: Bold sans-serif for impact
+- **Body Copy**: Clean sans-serif for readability
+- **Taglines**: White on navy for maximum visibility
+- **Maintain Consistency**: Use the same typeface family throughout
 
 ## Features
 
-### Smart Font Application
+### Brand Color Application
 
-- Applies Poppins font to headings (24pt and larger)
-- Applies Lora font to body text
-- Automatically falls back to Arial/Georgia if custom fonts unavailable
-- Preserves readability across all systems
+- Applies precise EET Group color values
+- Uses navy blue for primary elements
+- Incorporates teal and magenta accents strategically
+- Maintains clean white space
+- Ensures proper contrast ratios
 
-### Text Styling
+### Typography System
 
-- Headings (24pt+): Poppins font
-- Body text: Lora font
-- Smart color selection based on background
-- Preserves text hierarchy and formatting
+- Clean sans-serif fonts throughout
+- Bold headings for clear hierarchy
+- Readable body text sizing
+- Professional yet accessible tone
+- Consistent spacing and alignment
 
-### Shape and Accent Colors
+### Visual Elements
 
-- Non-text shapes use accent colors
-- Cycles through orange, blue, and green accents
-- Maintains visual interest while staying on-brand
+- "Come together" circular badges
+- Interlinked loop graphics
+- Navy dot accents
+- EET logo with motion lines
+- Connection-themed graphics
 
 ## Technical Details
 
-### Font Management
+### Color Values (RGB)
 
-- Uses system-installed Poppins and Lora fonts when available
-- Provides automatic fallback to Arial (headings) and Georgia (body)
-- No font installation required - works with existing system fonts
-- For best results, pre-install Poppins and Lora fonts in your environment
+- Deep Navy Blue: RGB(30, 58, 95)
+- Clean White: RGB(255, 255, 255)
+- Subtle Gray: RGB(245, 245, 245)
+- Bright Blue: RGB(0, 102, 204)
+- Teal: RGB(0, 160, 176)
+- Magenta: RGB(230, 0, 126)
 
-### Color Application
+### Best Practices
 
-- Uses RGB color values for precise brand matching
-- Applied via python-pptx's RGBColor class
-- Maintains color fidelity across different systems
+- Maintain generous white space (minimum 40px margins)
+- Use navy blue for primary CTAs and key elements
+- Apply loop graphics to reinforce partnership themes
+- Ensure accessibility with proper contrast ratios
+- Keep layouts clean and uncluttered
+- Use the "Come together" badge consistently
+- Balance professional appearance with approachability
+
+### Brand Voice
+
+- **Professional**: Authoritative B2B IT distributor
+- **Collaborative**: "Come together" messaging
+- **Efficient**: Speed and movement in design
+- **Modern**: Contemporary aesthetic and approach
+- **Accessible**: Clear, readable, user-friendly
+
+## Use Cases
+
+This skill is ideal for:
+
+- Marketing materials and collateral
+- Sales presentations and pitch decks
+- Website design and digital assets
+- Internal communications
+- Partnership proposals
+- Event materials and signage
+- Social media graphics
+- Email templates
+- Documentation and reports
+
+---
+
+*The EET Group design language creates a cohesive, professional brand identity that emphasizes connection, partnership, and modern B2B IT distribution excellence.*
